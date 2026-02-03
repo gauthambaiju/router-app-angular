@@ -1,0 +1,10 @@
+nav a {
+    color: white;
+    margin-inline: 30px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
